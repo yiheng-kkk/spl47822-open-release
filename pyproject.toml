@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spl47822-open"
+version = "0.1.0"
+description = "Open audit utilities for SPL-47822 seed-level MPM particle point-cloud results."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Yiheng Huang"},
+  {name = "Muzhou Hou"}
+]
+
+[project.scripts]
+spl47822-audit = "spl47822_open.audit:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
